@@ -1,0 +1,19 @@
+{
+  "name": "llm-roundtable",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A GitHub Pages chat room where Playwright browser workers relay bounded conversations between logged-in LLM websites.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node relay/server.js",
+    "agent": "node agent/worker.js",
+    "check": "node --check relay/server.js && node --check agent/worker.js && node --check docs/app.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "playwright": "^1.57.0",
+    "ws": "^8.18.3"
+  }
+}
